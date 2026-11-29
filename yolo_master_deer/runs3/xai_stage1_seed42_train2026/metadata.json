@@ -1,0 +1,76 @@
+{
+  "weights": "D:\\program\\yolo-master\\yolo_master_deer\\runs3\\runs3_compare\\compare_master_split42_train2026\\weights\\best.pt",
+  "source": "C:\\Users\\Eattin\\Downloads\\data.rar\\day_plus\\白天室内\\images\\20260717T130459Z_20260717T130756Z_frame_000007.jpg",
+  "class_id": 0,
+  "selected_detections": [
+    {
+      "box_xyxy": [
+        1386.9306640625,
+        264.1448974609375,
+        1800.5400390625,
+        714.6566162109375
+      ],
+      "confidence": 0.8237330913543701
+    },
+    {
+      "box_xyxy": [
+        1276.569580078125,
+        228.7958984375,
+        1439.459228515625,
+        337.68316650390625
+      ],
+      "confidence": 0.5560009479522705
+    },
+    {
+      "box_xyxy": [
+        1312.70751953125,
+        297.590576171875,
+        1553.1826171875,
+        451.57177734375
+      ],
+      "confidence": 0.47128191590309143
+    }
+  ],
+  "target_definition": "maximum raw one-to-many Detect class logit within each selected pyramid scale",
+  "cam_method": "gradcam",
+  "layer_methods": {
+    "P3": "gradcam",
+    "P4": "gradcam",
+    "P5": "layercam (fallback: requested CAM was all-zero)"
+  },
+  "layer_indices_p3_p4_p5": [
+    18,
+    21,
+    24
+  ],
+  "layer_shapes": {
+    "P3": [
+      1,
+      64,
+      80,
+      80
+    ],
+    "P4": [
+      1,
+      128,
+      40,
+      40
+    ],
+    "P5": [
+      1,
+      128,
+      20,
+      20
+    ]
+  },
+  "imgsz": 640,
+  "letterbox": {
+    "scale": 0.25,
+    "left": 0,
+    "top": 140,
+    "resized_w": 640,
+    "resized_h": 360
+  },
+  "inverse_letterbox_checked": true,
+  "device": "cpu"
+}

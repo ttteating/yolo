@@ -1,0 +1,32 @@
+{
+  "python": "C:\\Users\\Eattin\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "python_version": "3.12.5",
+  "torch": "2.8.0+cu126",
+  "framework": "D:\\program\\yolo-master\\Ultralytics\\__init__.py",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_bytes": 8585216000,
+  "git_status_sha256": "0ecb1d827d10fc5918bb322fa7444b09216b9e8409626db2e59768ee871babac",
+  "git_status_lines": 2703,
+  "source_hashes": {
+    "ultralytics/utils/nms.py": "4475143407d85396acf047007166a1e516f1a5fd5cdb783a69c72724491e34f9",
+    "ultralytics/cfg/default.yaml": "c1624881588bd3206c2bd25994d9b42efe95fa4ef9bbc9080368bcd5c50b8904",
+    "ultralytics/cfg/__init__.py": "801450709754d5d53dd5b2582b800ba9663ae20feaa33ade254cd3e434d907a0",
+    "ultralytics/models/yolo/detect/predict.py": "3abdd1d9479e44fd3cf6b23b2e3569b886064ac01ab395a8a67137f8573b389b",
+    "ultralytics/models/yolo/detect/val.py": "c2d0d9b19d2f212896210feb4c6b9190c1e633aba6353e1821e991636db76ed7"
+  },
+  "evaluation": {
+    "imgsz": 960,
+    "batch": 8,
+    "device": 0,
+    "workers": 0,
+    "conf_ap": 0.001,
+    "conf_dup": 0.25,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "experiment_script_hashes": {
+    "yolo_master_deer\\scripts\\diagnose_improvements.py": "c8c45b3747fa5a3cdb0ae06b258a7dd6de44a89ed9c55987804e514864966a08",
+    "yolo_master_deer\\scripts\\improvement_data.py": "54dc5235ff3bd6fc03b766d1d618ff8d5b5da6aced44e1dc87013e2317f6ddbd",
+    "yolo_master_deer\\scripts\\improvement_evaluation.py": "59b11ea4ac2d5765b05e006163b043abbca405c308b6a2b77e43ae0d359e0b93"
+  }
+}

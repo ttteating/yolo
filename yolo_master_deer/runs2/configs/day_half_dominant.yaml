@@ -1,0 +1,5 @@
+names:
+  0: Moschus berezovskii
+train: D:\program\yolo-master\yolo_master_deer\runs2\manifests\day_train_half_dominant.txt
+val: D:\program\yolo-master\yolo_master_deer\runs2\data\day_data\images\val
+test: D:\program\yolo-master\yolo_master_deer\runs2\data\day_data\images\test

@@ -1,0 +1,14 @@
+{
+  "map5095": 0.5949955613082436,
+  "map50": 0.8968743303262955,
+  "images": 494,
+  "duplicate_images": 21,
+  "dup_rate": 0.04251012145748988,
+  "pairs": 21,
+  "extra_boxes": 21,
+  "double_images": 110,
+  "eligible_double_images": 69,
+  "killed_double_images": 0,
+  "kill_rate_all": 0.0,
+  "kill_rate_eligible": 0.0
+}

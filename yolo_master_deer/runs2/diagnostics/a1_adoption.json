@@ -1,0 +1,16 @@
+[
+  {
+    "model": "master",
+    "mean_delta_ap": -0.0005648895526295106,
+    "mean_ap_gate_passed": true,
+    "all_seed_gates_passed": true,
+    "adopt_for_day": true
+  },
+  {
+    "model": "yolov8n",
+    "mean_delta_ap": -0.005015654652180346,
+    "mean_ap_gate_passed": false,
+    "all_seed_gates_passed": false,
+    "adopt_for_day": false
+  }
+]

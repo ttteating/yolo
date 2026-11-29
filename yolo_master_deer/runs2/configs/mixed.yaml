@@ -1,0 +1,11 @@
+train:
+- D:\program\yolo-master\yolo_master_deer\runs2\data\day_data\images\train
+- D:\program\yolo-master\yolo_master_deer\runs2\data\night_data\images\train
+val:
+- D:\program\yolo-master\yolo_master_deer\runs2\data\day_data\images\val
+- D:\program\yolo-master\yolo_master_deer\runs2\data\night_data\images\val
+test:
+- D:\program\yolo-master\yolo_master_deer\runs2\data\day_data\images\test
+- D:\program\yolo-master\yolo_master_deer\runs2\data\night_data\images\test
+names:
+  0: Moschus berezovskii

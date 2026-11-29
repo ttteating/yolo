@@ -1,0 +1,33 @@
+{
+  "sampling_seed": 20261107,
+  "size": 57,
+  "test_counts": {
+    "single_w3": 60,
+    "single_w1": 93,
+    "single_w2": 58,
+    "single_w0": 20,
+    "multiple_w1": 12,
+    "multiple_w0": 2,
+    "empty": 8
+  },
+  "val_counts": {
+    "single_w2": 123,
+    "single_w1": 76,
+    "single_w0": 4,
+    "empty": 2,
+    "single_w3": 53,
+    "multiple_w2": 145,
+    "multiple_w1": 36
+  },
+  "selected_counts": {
+    "single_w3": 14,
+    "single_w1": 21,
+    "single_w2": 13,
+    "single_w0": 4,
+    "multiple_w1": 3,
+    "multiple_w0": 0,
+    "empty": 2
+  },
+  "manifest_sha256": "9627b886b2c6405479242b147a22c57155fd06ab24f688cf40588fc358e6debf",
+  "warning": "Small matched subset; report its size and residual composition, not a causal gap."
+}

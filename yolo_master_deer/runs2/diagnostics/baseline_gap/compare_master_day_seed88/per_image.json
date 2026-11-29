@@ -1,0 +1,401 @@
+[
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\20260507T124430Z_20260507T124500Z_frame_000031.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.7242231369018555
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\20260507T124430Z_20260507T124500Z_frame_000030.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 2,
+    "max_conf": 0.8256450295448303
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\20260507T124430Z_20260507T124500Z_frame_000004.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.6408576965332031
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\20260507T124430Z_20260507T124500Z_frame_000003.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.7497373223304749
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T101502Z_20260516T101520Z_frame_000011.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.6508476138114929
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T101502Z_20260516T101520Z_frame_000009.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 2,
+    "max_conf": 0.6512477993965149
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T101502Z_20260516T101520Z_frame_000008.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 2,
+    "max_conf": 0.6540439128875732
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T101502Z_20260516T101520Z_frame_000003.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.6931121945381165
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T101502Z_20260516T101520Z_frame_000023.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 2,
+    "max_conf": 0.6662200093269348
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T101502Z_20260516T101520Z_frame_000017.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.644820511341095
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T143924Z_20260516T143950Z_frame_000024.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 2,
+    "max_conf": 0.8167269825935364
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T143924Z_20260516T143950Z_frame_000023.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 2,
+    "max_conf": 0.8452455997467041
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T143924Z_20260516T143950Z_frame_000018.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8712594509124756
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T143924Z_20260516T143950Z_frame_000016.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.939186155796051
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Five20260516T143924Z_20260516T143950Z_frame_000025.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.7875841856002808
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\One20260520T120038Z_20260520T120124Z_frame_000008.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8192655444145203
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Four20260509T124217Z_20260509T124231Z_frame_000017.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.7289940118789673
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Seven20260514T093605Z_20260514T093640Z_frame_000017.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8314123153686523
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Seven20260514T093605Z_20260514T093640Z_frame_000006.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8472523093223572
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\One20260520T120038Z_20260520T120124Z_frame_000018.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.5288482308387756
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\One20260520T120038Z_20260520T120124Z_frame_000010.jpg",
+    "pairs": 2,
+    "extra_boxes": 1,
+    "boxes": 3,
+    "max_conf": 0.8230830430984497
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Three20260520T163401Z_20260520T163430Z_frame_000014.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.25734519958496094
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Three20260520T163401Z_20260520T163430Z_frame_000010.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 0,
+    "max_conf": 0.0
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Three20260520T163401Z_20260520T163430Z_frame_000006.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 0,
+    "max_conf": 0.0
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Three20260520T163401Z_20260520T163430Z_frame_000004.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 0,
+    "max_conf": 0.0
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000037.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8529024720191956
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000035.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8613109588623047
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000033.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8769577741622925
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000058.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8559497594833374
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000056.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8403628468513489
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000046.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8334755301475525
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000043.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8727618455886841
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000091.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.9031383991241455
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000089.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.9056718349456787
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000087.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8738937973976135
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000060.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8840727210044861
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000146.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8916770815849304
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000136.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8552822470664978
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000245.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 2,
+    "max_conf": 0.8634893894195557
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\大趴小觅食20260630T145500Z_20260630T150000Z_frame_000278.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8936673402786255
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000013.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.6567009687423706
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000012.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8183478713035583
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000011.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 0,
+    "max_conf": 0.0
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000029.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.7353183031082153
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000027.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 3,
+    "max_conf": 0.6621281504631042
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000025.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8496341705322266
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000016.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8340277671813965
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000015.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.7966613173484802
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000050.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8449482917785645
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000048.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 2,
+    "max_conf": 0.6943472623825073
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Eight20260512T075907Z_20260512T075925Z_frame_000018.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 0,
+    "max_conf": 0.0
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Eight20260512T075907Z_20260512T075925Z_frame_000017.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.5833278298377991
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Eight20260512T075907Z_20260512T075925Z_frame_000015.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8832857608795166
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Eight20260512T075907Z_20260512T075925Z_frame_000014.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.824641764163971
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Eight20260512T075907Z_20260512T075925Z_frame_000013.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 1,
+    "max_conf": 0.8192113637924194
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\Eight20260512T075907Z_20260512T075925Z_frame_000011.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 0,
+    "max_conf": 0.0
+  },
+  {
+    "image": "D:\\program\\yolo-master\\yolo_master_deer\\runs2\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000094.jpg",
+    "pairs": 0,
+    "extra_boxes": 0,
+    "boxes": 3,
+    "max_conf": 0.8418273329734802
+  }
+]

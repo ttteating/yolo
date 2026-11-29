@@ -1,0 +1,6 @@
+path: C:/Users/Eattin/Downloads/data.rar/day_plus
+train: D:/program/yolo-master/yolo_master_deer/runs3/test_v4_local_evaluation_moe_aux0_lr1/rebased/seed_42/train.txt
+val: D:/program/yolo-master/yolo_master_deer/runs3/test_v4_local_evaluation_moe_aux0_lr1/rebased/seed_42/val.txt
+test: D:/program/yolo-master/yolo_master_deer/runs3/test_v4_local_evaluation_moe_aux0_lr1/rebased/seed_42/test.txt
+names:
+  0: Moschus berezovskii

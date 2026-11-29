@@ -1,0 +1,15 @@
+{
+  "dominant_videos": [
+    "小麝爬小树 亲子行为20260630T091106Z_20260630T091606Z",
+    "两麝亲子行为→一麝进入趴20260630T130445Z_20260630T130922Z"
+  ],
+  "dominant_counts": {
+    "小麝爬小树 亲子行为20260630T091106Z_20260630T091606Z": 221,
+    "两麝亲子行为→一麝进入趴20260630T130445Z_20260630T130922Z": 220
+  },
+  "original_train": 1314,
+  "subsampled_train": 1094,
+  "empty_train": 58,
+  "negative_minimum": 70,
+  "negative_maximum": 113
+}

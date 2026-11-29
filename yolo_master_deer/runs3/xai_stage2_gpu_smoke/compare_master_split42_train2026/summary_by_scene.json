@@ -1,0 +1,23 @@
+[
+  {
+    "scene": "day_indoor",
+    "detections": 3,
+    "images": 1,
+    "ratio_in_out_mean": 50.71205288860387,
+    "ratio_in_out_median": 22.506130575125308,
+    "ratio_in_out_q25": 21.42374599622087,
+    "ratio_in_out_q75": 65.8973986242476,
+    "high_resp_out_ratio_mean": 0.09030854699355027,
+    "high_resp_out_ratio_median": 0.000463253126958607,
+    "high_resp_out_ratio_q25": 0.0002316265634793035,
+    "high_resp_out_ratio_q75": 0.1354628204903254,
+    "high_resp_in_ratio_mean": 0.2959595595739801,
+    "high_resp_in_ratio_median": 0.13270839578167154,
+    "high_resp_in_ratio_q25": 0.07917053328781633,
+    "high_resp_in_ratio_q75": 0.4311230039639896,
+    "object_high_area_fraction_mean": 0.11090896216815817,
+    "object_high_area_fraction_median": 0.05647957684396121,
+    "object_high_area_fraction_q25": 0.03138561620123947,
+    "object_high_area_fraction_q75": 0.1632176154729784
+  }
+]

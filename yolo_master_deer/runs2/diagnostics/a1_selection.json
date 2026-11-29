@@ -1,0 +1,14 @@
+{
+  "status": "frozen_for_single_test",
+  "threshold": 0.8,
+  "area_ratio": 0.4,
+  "val_dup_reduction": 1.0,
+  "validation_prediction_hashes": {
+    "compare_master_day_seed0": "2fd26cca2c01b24532e18454a40601314452d7c55e6b615ab12efa09045d1fb4",
+    "compare_master_day_seed123": "6162ffc76796c069f4fb693e23866ab0f5756a25b0a7669b15206b5ab50ff6d9",
+    "compare_master_day_seed88": "3d7a6692fbced497742e5aedde6db4355c3f761a1f1dd3a53e911b81ab0a4e8e",
+    "compare_yolov8n_day_seed0": "4f3ed750ac44e1e40ffcfd3651efbfaf312823d65382fc1a0f404193e011fb4c",
+    "compare_yolov8n_day_seed123": "9988abb360c02eb6f617ce441750ef02afdc47cdfcb16d82889a0684a4486cfa",
+    "compare_yolov8n_day_seed88": "55560eac620207e986fb88d84c1a0375240c6fbb3718a72f3dff14b849edee33"
+  }
+}

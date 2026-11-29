@@ -1,0 +1,16 @@
+{
+  "authorized": true,
+  "baseline_dup": "complete_18_runs",
+  "baseline_gap": "complete_6_day_runs_57_image_subset_with_residual_shift",
+  "baseline_fp_bg": "unavailable_no_independent_basin_negative_images",
+  "a1": "complete_frozen_val_parameters_single_test_evaluation",
+  "a1_parameters": {"iomin_threshold": 0.8, "iomin_area_ratio": 0.4},
+  "a1_master_day": "passed",
+  "a1_yolov8n_day": "rejected_ap_drop_exceeds_0.005",
+  "default_enabled": false,
+  "c_training": "not_started_missing_required_fp_bg_baseline_and_new_training_negatives",
+  "b_training": "not_started_plan_stop_condition_missing_fp_bg_baseline",
+  "next_required_input": "Independent basin-without-deer image directories, with training and evaluation provenance separated",
+  "tests_passed": 34,
+  "report": "stage0_a1_report.md"
+}
