@@ -1,0 +1,50 @@
+{
+  "model": "train2026",
+  "seed": "seed_123",
+  "selected_margin": 0.0,
+  "test_evaluation_count": 1,
+  "baseline": {
+    "mAP50": 0.9741700255377221,
+    "mAP50_95": 0.6977501818941044,
+    "P_conf_0_25": 0.9257907542579076,
+    "R_conf_0_25": 0.9731457800511509,
+    "P_R_iou_threshold": 0.5,
+    "deployment_conf": 0.25,
+    "whole_AP50": 0.5867291654884199,
+    "whole_AP50_95": 0.43911900091343903,
+    "image_count": 561,
+    "ground_truth_count": 782,
+    "deployment_TP": 761,
+    "deployment_FP": 61
+  },
+  "filtered": {
+    "mAP50": 0.945337322703391,
+    "mAP50_95": 0.6706241234210919,
+    "P_conf_0_25": 0.9477806788511749,
+    "R_conf_0_25": 0.928388746803069,
+    "P_R_iou_threshold": 0.5,
+    "deployment_conf": 0.25,
+    "whole_AP50": 0.5867291654884199,
+    "whole_AP50_95": 0.43911900091343903,
+    "image_count": 561,
+    "ground_truth_count": 782,
+    "deployment_TP": 726,
+    "deployment_FP": 40
+  },
+  "filter": {
+    "total_detections_before_filter": 2820,
+    "filtered_box_count": 391,
+    "kept_box_count": 2429,
+    "spatial_gate_hit_count": 391,
+    "duplicate_eligible_denominator": 3,
+    "part_duplicate_rate": 130.33333333333334
+  },
+  "deltas": {
+    "delta_mAP50": -0.028832702834331148,
+    "delta_mAP50_95": -0.027126058473012526,
+    "delta_P_conf_0_25": 0.021989924593267318,
+    "delta_R_conf_0_25": -0.04475703324808189,
+    "delta_whole_AP50": 0.0,
+    "delta_whole_AP50_95": 0.0
+  }
+}

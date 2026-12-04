@@ -186,6 +186,7 @@ calibration_*.npy
 # Training logs
 args.yaml
 results.csv
+result/
 
 # CI test asset cache
 .ultralytics_cache/

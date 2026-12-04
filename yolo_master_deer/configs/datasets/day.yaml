@@ -1,0 +1,6 @@
+train: C:/Users/Eattin/Downloads/data.rar/data/day_data/images/train
+val: C:/Users/Eattin/Downloads/data.rar/data/day_data/images/val
+test: C:/Users/Eattin/Downloads/data.rar/data/day_data/images/test
+
+names:
+  0: Moschus berezovskii

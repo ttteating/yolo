@@ -1,0 +1,621 @@
+{
+  "method": "Visual contact-sheet review of all 68 candidates, followed by 1280x720 review of basin candidates 2,3,4",
+  "confirmed_eval_count": 0,
+  "required_new_training_count": 70,
+  "existing_training_basin_count": 2,
+  "review": [
+    {
+      "index": 0,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T171223Z_20260406T171231Z_frame_000001.jpg",
+      "split": "train",
+      "image_sha256": "28ae5888f8da05f3dae5069ff5aff22b5f95886af14e9ebb9c0eb09102d2e779",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 1,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T171223Z_20260406T171231Z_frame_000005.jpg",
+      "split": "train",
+      "image_sha256": "e4dbb71c6ce05676df04dd273f2ce5745ac6d4d5f28cc89feb625770084becc4",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 2,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T174200Z_20260406T174217Z_frame_000006.jpg",
+      "split": "train",
+      "image_sha256": "1ed37616b018e7d869418be7b4aab952309483578f519bbc260a59637bc6f336",
+      "status": "excluded_partial_deer_visible_despite_empty_label",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 3,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T174200Z_20260406T174217Z_frame_000007.jpg",
+      "split": "train",
+      "image_sha256": "213dcbc7c29845d713568798cc6760551a8f9b1d8fbfb10ca497e28e694c1fbe",
+      "status": "existing_training_basin_not_new",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 4,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T174200Z_20260406T174217Z_frame_000008.jpg",
+      "split": "train",
+      "image_sha256": "17cea14fa125471b99bdd2ff5de09614b3481c3c32fca517bff433cfd40a5d0e",
+      "status": "existing_training_basin_not_new",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 5,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T175446Z_20260406T175452Z_frame_000001.jpg",
+      "split": "train",
+      "image_sha256": "cabbbc9761c2427240a02f6c335fa2262bbcdcb30994017ce444cc70e34fe0ad",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 6,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T175446Z_20260406T175452Z_frame_000004.jpg",
+      "split": "train",
+      "image_sha256": "da25f448e2ecacec7929d3c52feb01801c48adfb188d75eb5ee0769219889d10",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 7,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T175446Z_20260406T175452Z_frame_000005.jpg",
+      "split": "train",
+      "image_sha256": "d06b556add096c003e2101500c1bd01d5520151c3ad4d524f11b4173c9923d3c",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 8,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T184042Z_20260406T184100Z_frame_000003.jpg",
+      "split": "train",
+      "image_sha256": "72f2f8a9bc02b6be0d3c0b0628ab73f5bab56f3380c2c82149bc21d9da457402",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 9,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T184042Z_20260406T184100Z_frame_000004.jpg",
+      "split": "train",
+      "image_sha256": "e315bf648fae945037c1c957742a414f22b571cce05e4010ba7238383a11edb0",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 10,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\20260406T184042Z_20260406T184100Z_frame_000008.jpg",
+      "split": "train",
+      "image_sha256": "8de08c6fccd8d30523f59c140dc4383dd37036009eaf1879f9e15b9f1ea6e35a",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 11,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000001.jpg",
+      "split": "train",
+      "image_sha256": "781d379599682c3e09da1b6c9b472a8d55fc7117bf456ab2ea67d64901b26b9a",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 12,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000003.jpg",
+      "split": "train",
+      "image_sha256": "e068f81577a7085cb56d1d6af2b3799aefb81e947ac736cd68d09ebb63f24818",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 13,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000004.jpg",
+      "split": "train",
+      "image_sha256": "9f7b078b8362c4d4790a413e71dea2f5d03c83a7951d613f40b5a142f8c82fd0",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 14,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000005.jpg",
+      "split": "train",
+      "image_sha256": "c0a71ff4c0c744635c5abca3815380559dadceb547d2a803f2522144b5291a04",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 15,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000006.jpg",
+      "split": "train",
+      "image_sha256": "a061871e6294f3731baabd1befcf4eec073f000edd358f4c0742ffd9364e332d",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 16,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000007.jpg",
+      "split": "train",
+      "image_sha256": "93e593d39dc32dc43ced36bf63c25ca0be8f1d578f29a70a9e88b762924e34f8",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 17,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000008.jpg",
+      "split": "train",
+      "image_sha256": "a881c95108e8ca31478cb4388e4252a2f4293b2327f62d08fb42bd780425933b",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 18,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000009.jpg",
+      "split": "train",
+      "image_sha256": "f05dca4c8a37b3d1a0fa2beec061ea12f63fc01771f498e2e55cc9e1e07547d3",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 19,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000010.jpg",
+      "split": "train",
+      "image_sha256": "2bef779ad0094ab59e85a8fa534962e8a48e7fc98bdb4bd1cecb3c90a961c7b6",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 20,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000011.jpg",
+      "split": "train",
+      "image_sha256": "c2b3ae40a3e761a235334170d2d5d3725987032472ceaf71c841e10d9e7cc2ea",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 21,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000012.jpg",
+      "split": "train",
+      "image_sha256": "1cc28f27a1eaebf4226726b345c9a1f717577c7e395b76a7c138bdd0aea75720",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 22,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000014.jpg",
+      "split": "train",
+      "image_sha256": "ad0bcdbd0117a9a0a4a1802fd0e57de8b2195a80a5226826dcb10e70ce95127c",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 23,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000015.jpg",
+      "split": "train",
+      "image_sha256": "6dfa9181346970ddf19e107ea863092c2bfb626f0ae66c0b3aa3ece729a7cb74",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 24,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000016.jpg",
+      "split": "train",
+      "image_sha256": "9158cdd64da1e486b55ff810cb3ae4dbb9ca2901aa0d0684943d9a75d244d587",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 25,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000017.jpg",
+      "split": "train",
+      "image_sha256": "5c5b9862a40832e4b795f1bebc677f6bad0e1bd9bf3aeac8f722507a84cf21cd",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 26,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000018.jpg",
+      "split": "train",
+      "image_sha256": "af36d0b5460cd6e56ffc89281a5d12b40b84e11bc06cfe836731204c3cd0c9f5",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 27,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000019.jpg",
+      "split": "train",
+      "image_sha256": "cd7163c7672eedfba8ce256ea2b3581f9237570b3fabe175c552a7f90137620b",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 28,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000020.jpg",
+      "split": "train",
+      "image_sha256": "074d972817c16a88a7ce9aaf40fb9b81f085d211069bc48278b1af313f08673b",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 29,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000021.jpg",
+      "split": "train",
+      "image_sha256": "6595ba8f9fa0662dad6c71a0bc45504f85c81265f1c75a5a4a0a16cded9b6284",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 30,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000022.jpg",
+      "split": "train",
+      "image_sha256": "d36c63b917d67ac8336e92206b2e7be138e86a5509191c3115087fa7c9107f10",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 31,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000023.jpg",
+      "split": "train",
+      "image_sha256": "b8bbd1e0252d109d476cc603d1fe6f3b0f6f89d228407eaa4783a1e379b8791c",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 32,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000024.jpg",
+      "split": "train",
+      "image_sha256": "ee7fe1fec281183a9d92a4d440fc0c3137dc62893303f1023cee46fc9b1b0c4f",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 33,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000025.jpg",
+      "split": "train",
+      "image_sha256": "f544a164f379e545f5909079668c6918c1e59514c3dd01419ed042bcd5d72a57",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 34,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000026.jpg",
+      "split": "train",
+      "image_sha256": "a278a1fd1f95b304c75b9c2b721eaf1d80c6ffa6d4dc19ca2e8451b4ef4ead86",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 35,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000027.jpg",
+      "split": "train",
+      "image_sha256": "d04ad240ba015cdce6a7536ad03e086805165befcefb9bcf4195795d5bc68fd8",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 36,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000028.jpg",
+      "split": "train",
+      "image_sha256": "6ae20e7bd0d90e41a354b6e16ce269c5ceada90645a8e4bae0df7ef7618bae34",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 37,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T092910Z_20260514T093040Z_frame_000057.jpg",
+      "split": "train",
+      "image_sha256": "19147e2ef738dc10a415644ea60a39a279576c6289e94d575fe28d519c6c07a9",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 38,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T093140Z_20260514T093222Z_frame_000002.jpg",
+      "split": "train",
+      "image_sha256": "66f799c696f8228d191dc2d9c04ab156b37f1248e5f5b486dd7a665d1cf3d980",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 39,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T093140Z_20260514T093222Z_frame_000003.jpg",
+      "split": "train",
+      "image_sha256": "0c79aaec96466f95f104680b7636548cfe8078f4b57aa2fa357e6cc054bbcde2",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 40,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T093140Z_20260514T093222Z_frame_000004.jpg",
+      "split": "train",
+      "image_sha256": "90866d8cd357c03992edc73984c140f45b211a8a12ae45bf45a42f522ca0b997",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 41,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T093140Z_20260514T093222Z_frame_000005.jpg",
+      "split": "train",
+      "image_sha256": "913852ffdba770e8e2af26f8869e13aba60021da0958d4a71f515d9197d46c57",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 42,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Eight20260514T093140Z_20260514T093222Z_frame_000006.jpg",
+      "split": "train",
+      "image_sha256": "7e603d38598708444fa0962d460e22e665fd5b78a20c2a8014c8c4c4359138f7",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 43,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260516T152122Z_20260516T152300Z_frame_000001.jpg",
+      "split": "train",
+      "image_sha256": "5d143e1165a9aa436a883e1b2f73bff0a2c877325b2c301073a90a305454cbd0",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 44,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260516T152122Z_20260516T152300Z_frame_000079.jpg",
+      "split": "train",
+      "image_sha256": "cd7c23064a24e59559499c9117fbfd0b9a224f3fb8be3aab0c756bd729658120",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 45,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260516T152233Z_20260516T152300Z_frame_000007.jpg",
+      "split": "train",
+      "image_sha256": "cd7c23064a24e59559499c9117fbfd0b9a224f3fb8be3aab0c756bd729658120",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 46,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260516T152233Z_20260516T152300Z_frame_000008.jpg",
+      "split": "train",
+      "image_sha256": "141b560c0830cfcd1e5c2837cb81ebfd1b4491323b52e287a61ff8a0db086ade",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 47,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260516T152233Z_20260516T152300Z_frame_000026.jpg",
+      "split": "train",
+      "image_sha256": "4f7f203290242fe25209705a05ded925e8ddda75b77faae7d7de1456d331ab6c",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 48,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260521T094130Z_20260521T094200Z_frame_000010.jpg",
+      "split": "train",
+      "image_sha256": "229c4f074aacd8f9980341d2e95d26cce33158437db61df0e2e6ec53ca540e71",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 49,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260521T094130Z_20260521T094200Z_frame_000014.jpg",
+      "split": "train",
+      "image_sha256": "0c591858a78f4956670bec6b6abcb41e4cee1a6057be1e73bc7df9ff1853468d",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 50,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260521T094130Z_20260521T094200Z_frame_000030.jpg",
+      "split": "train",
+      "image_sha256": "b92195a9a35a4ac71ce0ace1246ca5c52b2e3de5d116f74c49bdee570de882e4",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 51,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\Two20260521T094130Z_20260521T094200Z_frame_000031.jpg",
+      "split": "train",
+      "image_sha256": "950d009c31e0d63edd1a286364df66cfaf5d8e3f4049975c59a6cf3b09fb78f8",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 52,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\两麝亲子行为→一麝进入趴20260630T130445Z_20260630T130922Z_frame_000218.jpg",
+      "split": "train",
+      "image_sha256": "71b41e2b28f6e1e26fa2b898eca5341c73b9cac98c94413a2b2c4a51d9b8b91a",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 53,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\两麝亲子行为→一麝进入趴20260630T130445Z_20260630T130922Z_frame_000219.jpg",
+      "split": "train",
+      "image_sha256": "16d6b8b3d5bb6efc0afd548ea18ee22e4c72bec5ec542c81bf8d6e78192fbeb1",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 54,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\两麝亲子行为→一麝进入趴20260630T130445Z_20260630T130922Z_frame_000220.jpg",
+      "split": "train",
+      "image_sha256": "3f95064fba284cef5b941d9e563ae5c76fcbab2290b71b7863ef90b5eceb43f0",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 55,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\两麝亲子行为→一麝进入趴20260630T130445Z_20260630T130922Z_frame_000221.jpg",
+      "split": "train",
+      "image_sha256": "de877e090fbc369b130176534d738849d4f33b3412dbaf97cfd5e881c826f596",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 56,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\两麝亲子行为→一麝进入趴20260630T130445Z_20260630T130922Z_frame_000222.jpg",
+      "split": "train",
+      "image_sha256": "3069845fd74dc43597b15ed93641998d7073fb79196b6eca05a916fc305ded31",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 57,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\train\\两麝亲子行为→一麝进入趴20260630T130445Z_20260630T130922Z_frame_000223.jpg",
+      "split": "train",
+      "image_sha256": "7095403c81843cbb98931e5bd509a065b1943b202fb430c6a6d565c3ebaf17a8",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 58,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\val\\Eight20260512T075907Z_20260512T075925Z_frame_000018.jpg",
+      "split": "val",
+      "image_sha256": "2624f831f16bdc086e0969deffa3bf0d8fa24b9b1c0804deb7a2c79836c79f2d",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 59,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\val\\觅食→亲子行为→觅食20260630T125940Z_20260630T130325Z_frame_000011.jpg",
+      "split": "val",
+      "image_sha256": "a368bdd93da4359ab8a2e1eeff206d6ae70cd48e0a1916fe65a46909491c2980",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 60,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\test\\past2_renamed\\frame_000078.png",
+      "split": "test",
+      "image_sha256": "501a01a4b566e5d770ff1d01f5f5c5de45694ec8145f2eb7bf6c819573bf4546",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 61,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\test\\past2_renamed\\frame_000079.png",
+      "split": "test",
+      "image_sha256": "f510fa49b17fcae2fac48a8e54e31c11d2291f5fb7dd076af9981d7b77caa2cc",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 62,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\test\\past2_renamed\\frame_000080.png",
+      "split": "test",
+      "image_sha256": "1c2078629dd0a0e9a028b47f816ee10519e807bac613333601dfe9e09a40b8a9",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 63,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\test\\past2_renamed\\frame_000081.png",
+      "split": "test",
+      "image_sha256": "f0edc1063797f86d57311fd3d08bead6a3e52e8f6e3d6efe7884b2b251847aa1",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 64,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\test\\past2_renamed\\frame_000082.png",
+      "split": "test",
+      "image_sha256": "0adfeed2e9fab993d70a57805348a2c01aeee616569e1f441afbf543b369da47",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 65,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\test\\past2_renamed\\frame_000083.png",
+      "split": "test",
+      "image_sha256": "a9aa8b2935a34951f2d9788fab156c466ccd7fc6521c4c9bf0b61e801dce2987",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 66,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\test\\past2_renamed\\frame_000084.png",
+      "split": "test",
+      "image_sha256": "f55a4c08f06a5d56344dfea295a742583e04ad31e03520a9db49490d2f881dba",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    },
+    {
+      "index": 67,
+      "image": "C:\\Users\\Eattin\\Downloads\\data.rar\\data\\day_data\\images\\test\\past2_renamed\\frame_000085.png",
+      "split": "test",
+      "image_sha256": "d2583bd23e95ad48e838e85508fcfc89f7238c49f3a438c6b55437f85e6d706d",
+      "status": "excluded_no_visible_basin",
+      "eligible_for_new_train": false,
+      "eligible_for_basin_eval": false
+    }
+  ],
+  "partial_deer_empty_label_candidate": 2
+}

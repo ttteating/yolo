@@ -1,0 +1,6 @@
+path: /root/autodl-tmp/linshe/splits_three_seeds/seed_123
+train: /root/autodl-tmp/linshe/splits_three_seeds/seed_123/train_images.txt
+val: /root/autodl-tmp/linshe/splits_three_seeds/seed_123/val_images.txt
+test: /root/autodl-tmp/linshe/splits_three_seeds/seed_123/test_images.txt
+names:
+  0: Moschus berezovskii

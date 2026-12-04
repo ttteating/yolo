@@ -1,0 +1,53 @@
+{
+  "datasets": {
+    "fold0": {
+      "yaml": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\video_aware_v2_final\\fold0\\data_fold0.yaml",
+      "counts": {
+        "train": 1961,
+        "val": 281,
+        "test": 561
+      },
+      "test_hash": "6fc04c48b3b74c9076d7ca24b410b8932acada2e4295e77282b209cd4e6655a4"
+    },
+    "fold1": {
+      "yaml": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\video_aware_v2_final\\fold1\\data_fold1.yaml",
+      "counts": {
+        "train": 1961,
+        "val": 281,
+        "test": 561
+      },
+      "test_hash": "6fc04c48b3b74c9076d7ca24b410b8932acada2e4295e77282b209cd4e6655a4"
+    },
+    "fold2": {
+      "yaml": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\video_aware_v2_final\\fold2\\data_fold2.yaml",
+      "counts": {
+        "train": 1961,
+        "val": 281,
+        "test": 561
+      },
+      "test_hash": "6fc04c48b3b74c9076d7ca24b410b8932acada2e4295e77282b209cd4e6655a4"
+    }
+  },
+  "pretrained": {
+    "master": {
+      "status": "loaded",
+      "sha256": "29e1b93f09b16c8cf7c402f36dcaafc19d4812155631ed45b769e941e4c88c32"
+    },
+    "yolov8n": {
+      "status": "loaded",
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36"
+    },
+    "yolo11n": {
+      "status": "missing",
+      "path": "D:\\program\\yolo-master\\yolo_master_deer\\weights\\yolo11n.pt"
+    },
+    "yolo26n": {
+      "status": "missing",
+      "path": "D:\\program\\yolo-master\\yolo_master_deer\\weights\\yolo26n.pt"
+    },
+    "fasterrcnn": {
+      "status": "missing",
+      "path": "D:\\program\\yolo-master\\yolo_master_deer\\weights\\fasterrcnn_resnet50_fpn_coco-258fb6c6.pth"
+    }
+  }
+}

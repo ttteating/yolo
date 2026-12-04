@@ -1,0 +1,18 @@
+{
+  "image": "/root/autodl-tmp/data/白天室内/images/20260406T160200Z_20260406T160310Z_frame_000024.jpg",
+  "crop_embedding_shape": [
+    512
+  ],
+  "filter_enabled_keep": [
+    true,
+    true
+  ],
+  "filter_disabled_keep": [
+    true,
+    true
+  ],
+  "independent_part_retained": true,
+  "spatial_gate_hit_count_enabled": 0,
+  "spatial_gate_hit_count_disabled": 0,
+  "success": true
+}

@@ -123,6 +123,9 @@ class DetectionValidator(BaseValidator):
             max_det=self.args.max_det,
             end2end=self.end2end,
             rotated=self.args.task == "obb",
+            use_iomin_suppress=self.args.use_iomin_suppress,
+            iomin_threshold=self.args.iomin_threshold,
+            iomin_area_ratio=self.args.iomin_area_ratio,
         )
         return [{"bboxes": x[:, :4], "conf": x[:, 4], "cls": x[:, 5], "extra": x[:, 6:]} for x in outputs]
 

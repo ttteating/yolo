@@ -10,6 +10,41 @@ from ultralytics.utils.metrics import batch_probiou, box_iou
 from ultralytics.utils.ops import xywh2xyxy
 
 
+def iomin_suppression(boxes, scores, classes, threshold=0.8, area_ratio=0.4):
+    """Return score-ordered indices after suppressing smaller-area nested HBB pairs of the same class.
+
+    Either box may be removed: the higher score wins. Equal scores preserve input order. Computation uses float32
+    for low precision inputs to avoid area overflow. This is a second pass after ordinary IoU NMS.
+    """
+    if not 0 <= threshold <= 1 or not 0 <= area_ratio <= 1:
+        raise ValueError("IoMin threshold and area ratio must be finite values in [0, 1]")
+    work = boxes.float() if boxes.dtype in (torch.float16, torch.bfloat16) else boxes
+    areas = (work[:, 2:] - work[:, :2]).clamp(min=0).prod(1)
+    order = scores.argsort(descending=True, stable=True)
+    keep = []
+    while order.numel():
+        current = order[0]
+        keep.append(current)
+        rest = order[1:]
+        if not rest.numel():
+            break
+        intersection = (
+            (torch.minimum(work[current, 2:], work[rest, 2:]) - torch.maximum(work[current, :2], work[rest, :2]))
+            .clamp(min=0)
+            .prod(1)
+        )
+        small = torch.minimum(areas[current], areas[rest])
+        large = torch.maximum(areas[current], areas[rest])
+        nested = (
+            (small > 0)
+            & (intersection > threshold * small)
+            & (small < area_ratio * large)
+            & (classes[current] == classes[rest])
+        )
+        order = rest[~nested]
+    return torch.stack(keep) if keep else torch.empty(0, dtype=torch.long, device=boxes.device)
+
+
 def non_max_suppression(
     prediction,
     conf_thres: float = 0.25,
@@ -26,6 +61,9 @@ def non_max_suppression(
     rotated: bool = False,
     end2end: bool = False,
     return_idxs: bool = False,
+    use_iomin_suppress: bool = False,
+    iomin_threshold: float = 0.8,
+    iomin_area_ratio: float = 0.4,
 ):
     """Perform non-maximum suppression (NMS) on prediction results.
 
@@ -49,6 +87,9 @@ def non_max_suppression(
         rotated (bool): Whether to handle Oriented Bounding Boxes (OBB).
         end2end (bool): Whether the model is end-to-end and doesn't require NMS.
         return_idxs (bool): Whether to return the indices of kept detections.
+        use_iomin_suppress (bool): Apply same-class containment suppression after HBB NMS. Defaults to False.
+        iomin_threshold (float): Strict minimum intersection divided by smaller area.
+        iomin_area_ratio (float): Strict maximum smaller/larger area ratio.
 
     Returns:
         (list[torch.Tensor] | tuple[list[torch.Tensor], list[torch.Tensor]]): List of detections per image with shape
@@ -58,6 +99,11 @@ def non_max_suppression(
     # Checks
     assert 0 <= conf_thres <= 1, f"Invalid Confidence threshold {conf_thres}, valid values are between 0.0 and 1.0"
     assert 0 <= iou_thres <= 1, f"Invalid IoU {iou_thres}, valid values are between 0.0 and 1.0"
+    if use_iomin_suppress:
+        if rotated:
+            raise ValueError("IoMin suppression supports axis-aligned boxes only")
+        if not 0 <= iomin_threshold <= 1 or not 0 <= iomin_area_ratio <= 1:
+            raise ValueError("IoMin threshold and area ratio must be finite values in [0, 1]")
     if isinstance(prediction, (list, tuple)):  # YOLOv8 model in validation mode, output = (inference_out, loss_out)
         prediction = prediction[0]  # select only inference output
     if classes is not None:
@@ -70,6 +116,10 @@ def non_max_suppression(
             if classes is not None:
                 mask &= (pred[:, 5:6] == classes).any(1)
             idx = mask.nonzero(as_tuple=False).view(-1)[:max_det]
+            if use_iomin_suppress:
+                idx = idx[
+                    iomin_suppression(pred[idx, :4], pred[idx, 4], pred[idx, 5], iomin_threshold, iomin_area_ratio)
+                ]
             output.append(pred[idx])
             keepi.append(idx)
         return (output, keepi) if return_idxs else output
@@ -160,7 +210,6 @@ def non_max_suppression(
             else:
                 i = TorchNMS.nms(boxes, scores, iou_thres)
         i = i[:max_det]  # limit detections
-
         output[xi] = x[i]
         if return_idxs:
             keepi[xi] = xk[i].view(-1)
@@ -168,6 +217,13 @@ def non_max_suppression(
             LOGGER.warning(f"NMS time limit {time_limit:.3f}s exceeded")
             break  # time limit exceeded
 
+    # Keep the optional second pass outside the original NMS time limit so it cannot truncate later batch images.
+    if use_iomin_suppress:
+        for xi, pred in enumerate(output):
+            keep = iomin_suppression(pred[:, :4], pred[:, 4], pred[:, 5], iomin_threshold, iomin_area_ratio)
+            output[xi] = pred[keep]
+            if return_idxs:
+                keepi[xi] = keepi[xi][keep]
     return (output, keepi) if return_idxs else output
 
 

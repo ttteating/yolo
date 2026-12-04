@@ -1,0 +1,64 @@
+{
+  "original_fixed_train_args": {
+    "patience": 20,
+    "cache": false,
+    "optimizer": "AdamW",
+    "lrf": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.001,
+    "warmup_epochs": 5.0,
+    "cos_lr": true,
+    "nbs": 64,
+    "freeze": 0,
+    "dropout": 0.0,
+    "amp": true,
+    "box": 7.5,
+    "cls": 0.5,
+    "dfl": 0.0,
+    "moe_aux_gain": 1.5,
+    "mosaic": 1.0,
+    "mixup": 0.0,
+    "copy_paste": 0.1,
+    "exist_ok": false,
+    "pretrained": true,
+    "save": true,
+    "val": true,
+    "plots": true
+  },
+  "original_cli_defaults": {
+    "epochs": 60,
+    "batch": 8,
+    "imgsz": 960,
+    "lr0": 5e-05,
+    "device": "0",
+    "train_workers": 8,
+    "comparison_workers": 4
+  },
+  "original_scenarios": [
+    "day",
+    "night",
+    "mixed"
+  ],
+  "original_seeds": [
+    0,
+    88,
+    123
+  ],
+  "new_folds": [
+    "fold0",
+    "fold1",
+    "fold2"
+  ],
+  "new_seeds": [
+    42,
+    123,
+    88
+  ],
+  "models": [
+    "master",
+    "yolov8n",
+    "yolo11n",
+    "yolo26n",
+    "fasterrcnn"
+  ]
+}

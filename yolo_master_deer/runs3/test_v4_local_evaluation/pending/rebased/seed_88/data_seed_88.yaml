@@ -1,6 +1,3 @@
-path: C:/Users/Eattin/Downloads/data.rar/day_plus
-train: D:/program/yolo-master/yolo_master_deer/runs3/test_v4_local_evaluation/pending/rebased/seed_88/train.txt
-val: D:/program/yolo-master/yolo_master_deer/runs3/test_v4_local_evaluation/pending/rebased/seed_88/val.txt
-test: D:/program/yolo-master/yolo_master_deer/runs3/test_v4_local_evaluation/pending/rebased/seed_88/test.txt
-names:
-  0: Moschus berezovskii
+version https://git-lfs.github.com/spec/v1
+oid sha256:579a3b758890977acc5279dc0d7fd7288229edd81cc76bd9af966417df3083f4
+size 418

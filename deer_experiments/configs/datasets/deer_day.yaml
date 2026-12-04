@@ -1,0 +1,6 @@
+# Paths are relative to this YAML directory. Keep `path` omitted.
+train: ../../data/day_data/day_data/images/train
+val: ../../data/day_data/day_data/images/val
+
+names:
+  0: deer

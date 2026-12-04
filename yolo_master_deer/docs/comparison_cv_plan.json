@@ -1,0 +1,33 @@
+[
+  {
+    "fold": "fold0",
+    "seed": 42,
+    "model": "master",
+    "command": [
+      "C:\\Users\\Eattin\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "D:\\program\\yolo-master\\yolo_master_deer\\scripts\\train.py",
+      "--data",
+      "fold0",
+      "--model",
+      "master",
+      "--epochs",
+      "60",
+      "--batch",
+      "8",
+      "--imgsz",
+      "960",
+      "--lr0",
+      "5e-05",
+      "--device",
+      "0",
+      "--workers",
+      "4",
+      "--seed",
+      "42",
+      "--name",
+      "compare_master_fold0_seed42",
+      "--project",
+      "D:\\program\\yolo-master\\yolo_master_deer\\runs"
+    ]
+  }
+]

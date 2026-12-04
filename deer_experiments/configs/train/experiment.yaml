@@ -1,0 +1,38 @@
+# All file paths are relative to the phase6 project root.
+experiment: baseline         # baseline / moe (v0 ES_MOE, no aux) / moe_aux (same model + aux)
+data: day                    # day / night / mixed
+weights: weights/yolov8n.pt  # Required local pretrained checkpoint
+aux_gain: 1.0                # Only used by moe_aux; moe always has auxiliary gain 0
+
+epochs: 100
+batch: 16
+imgsz: 640
+device: "0"                  # GPU index, or cpu
+workers: 4
+seed: 42
+seeds: null                 # Example: [42, 123, 2024]; null uses seed above
+deterministic: true
+
+optimizer: AdamW
+lr0: 0.001                  # Starting point for the AdamW comparison
+lrf: 0.01
+momentum: 0.9               # AdamW beta1; beta2 is 0.999 in this framework
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_bias_lr: 0.0         # Avoid the default 0.1 bias LR when using AdamW
+
+box: 7.5
+cls: 0.5
+dfl: 1.5
+
+patience: 0                  # Disable early stopping
+save: true
+save_period: -1             # Only standard best/last checkpoints
+val: true
+plots: true
+amp: true
+moe_dynamic_schedule: none
+moe_map_saturation_enabled: false
+
+project: runs
+name: null                  # Auto: experiment_data_seed_timestamp

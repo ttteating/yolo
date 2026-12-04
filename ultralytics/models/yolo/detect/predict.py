@@ -62,6 +62,9 @@ class DetectionPredictor(BasePredictor):
             end2end=getattr(self.model, "end2end", False),
             rotated=self.args.task == "obb",
             return_idxs=save_feats,
+            use_iomin_suppress=self.args.use_iomin_suppress,
+            iomin_threshold=self.args.iomin_threshold,
+            iomin_area_ratio=self.args.iomin_area_ratio,
         )
 
         if not isinstance(orig_imgs, list):  # input images are a torch.Tensor, not a list

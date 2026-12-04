@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "D:\\projects\\deer_creation\\phase6\\datasets",
+  "weights_dir": "D:\\projects\\deer_creation\\phase6\\YOLO-Master\\weights",
+  "runs_dir": "D:\\projects\\deer_creation\\phase6\\YOLO-Master\\runs",
+  "uuid": "b9e7bdc8bd96a57d1269e6bda640724deefd2d2b227933dffa197b4c03bec604",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

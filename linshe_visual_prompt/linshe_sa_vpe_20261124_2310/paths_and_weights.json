@@ -1,0 +1,112 @@
+{
+  "repository": "/root/autodl-tmp/yolo-master",
+  "run_id": "linshe_sa_vpe_20261124_2310",
+  "run_dir": "/root/autodl-tmp/yolo-master/linshe_visual_prompt/experiments/linshe_sa_vpe_20261124_2310",
+  "baseline_weights": {
+    "train88": {
+      "path": "/root/autodl-tmp/yolo-master/yolo_master_deer/runs/compare_yolov8n_split123_train88/weights/best.pt",
+      "sha256_before": "18eb44252f3ee0f7eea3d79fb9b78d3deda0ca7a7512713a5b95fe325ab55c83"
+    },
+    "train2027": {
+      "path": "/root/autodl-tmp/yolo-master/yolo_master_deer/runs/compare_yolov8n_split123_train2027/weights/best.pt",
+      "sha256_before": "5880ae095964ddafe533632fdce6a05b584e788287702ecc84b49d998bc46ad6"
+    },
+    "train2026": {
+      "path": "/root/autodl-tmp/yolo-master/yolo_master_deer/runs/compare_yolov8n_split123_train2026/weights/best.pt",
+      "sha256_before": "5f35e18c6ff3f113555b762cd7b660218fcf72af09fc470f6e5920a617103390"
+    }
+  },
+  "savpe_weight": {
+    "path": "/root/autodl-tmp/YOLOE-Real-Time-Seeing-Anything-main/pretrain/yoloe-v8s-seg.pt",
+    "sha256": "ac2b90ed23011495a3e86d89caeb3432a15129cac8d849ba121293c8fc1e0536"
+  },
+  "visual_prompt_bank": {
+    "path": "/root/autodl-tmp/yolo-master/visual_prompts.pt",
+    "sha256": "e9a4b639e29ef2615811f0e02acb3ce6e923e649ae498e8b79f6bd0a13a9713b",
+    "shape": [
+      6,
+      512
+    ],
+    "dtype": "torch.float32",
+    "all_finite": true,
+    "class_names": [
+      "whole",
+      "part_head",
+      "part_ear",
+      "part_leg",
+      "part_half",
+      "other_part"
+    ],
+    "counts": [
+      8,
+      8,
+      3,
+      5,
+      3,
+      6
+    ],
+    "prompt_count": 33,
+    "source_model": "D:\\program\\YOLOE-Real-Time-Seeing-Anything-main\\pretrain\\yoloe-v8s-seg.pt",
+    "source_imgsz": 640
+  },
+  "dataset_configs": {
+    "seed_123": {
+      "source_yaml": "/root/autodl-tmp/linshe/splits_three_seeds/seed_123/data.yaml",
+      "run_yaml": "/root/autodl-tmp/yolo-master/linshe_visual_prompt/experiments/linshe_sa_vpe_20261124_2310/data_configs/seed_123.yaml",
+      "val_list": "/root/autodl-tmp/linshe/splits_three_seeds/seed_123/val_images.txt",
+      "test_list": "/root/autodl-tmp/linshe/splits_three_seeds/seed_123/test_images.txt",
+      "image_paths_are_server_absolute": true
+    },
+    "seed_42": {
+      "source_yaml": "/root/autodl-tmp/linshe/splits_three_seeds/seed_42/data.yaml",
+      "run_yaml": "/root/autodl-tmp/yolo-master/linshe_visual_prompt/experiments/linshe_sa_vpe_20261124_2310/data_configs/seed_42.yaml",
+      "val_list": "/root/autodl-tmp/linshe/splits_three_seeds/seed_42/val_images.txt",
+      "test_list": "/root/autodl-tmp/linshe/splits_three_seeds/seed_42/test_images.txt",
+      "image_paths_are_server_absolute": true
+    },
+    "seed_88": {
+      "source_yaml": "/root/autodl-tmp/linshe/splits_three_seeds/seed_88/data.yaml",
+      "run_yaml": "/root/autodl-tmp/yolo-master/linshe_visual_prompt/experiments/linshe_sa_vpe_20261124_2310/data_configs/seed_88.yaml",
+      "val_list": "/root/autodl-tmp/linshe/splits_three_seeds/seed_88/val_images.txt",
+      "test_list": "/root/autodl-tmp/linshe/splits_three_seeds/seed_88/test_images.txt",
+      "image_paths_are_server_absolute": true
+    }
+  },
+  "path_mapping": {
+    "mapping": "/root/autodl-tmp/data/<condition>/images/* -> /root/autodl-tmp/data/<condition>/labels/*.txt",
+    "source_lists": "/root/autodl-tmp/linshe/splits_three_seeds",
+    "images_and_labels_verified": true,
+    "yaml_copies": "Run-local copies; original source data.yaml and image/label files are unchanged."
+  },
+  "protocol": {
+    "imgsz": 960,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "amp_argument": true,
+    "mAP_conf": 0.001,
+    "deployment_conf": 0.25,
+    "deployment_precision_recall_iou": 0.5,
+    "margin_candidates": [
+      0.0,
+      0.05,
+      0.1,
+      0.15
+    ],
+    "spatial_gate": "IoU >= 0.7 OR strict center-inside",
+    "duplicate_rate_denominator": "semantic part detections with IoU >= 0.7 AND strict center-inside the same semantic whole box",
+    "test_evaluations_per_combination": 1
+  },
+  "command": [
+    "/root/miniconda3/bin/python",
+    "scripts/evaluate_linshe_visual_filter.py",
+    "--run-id",
+    "linshe_sa_vpe_20261124_2310",
+    "--batch",
+    "16",
+    "--workers",
+    "4",
+    "--embedding-batch-size",
+    "16"
+  ],
+  "baseline_hashes_verified_unchanged_after_run": true
+}

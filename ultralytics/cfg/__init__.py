@@ -296,6 +296,8 @@ CFG_FLOAT_KEYS = frozenset(
 ) | MIXTURE_FLOAT_KEYS | STAL_FLOAT_KEYS
 CFG_FRACTION_KEYS = frozenset(
     {  # fractional floats use [0.0, 1.0], except dataset fraction uses (0.0, 1.0]
+        "iomin_threshold",
+        "iomin_area_ratio",
         "dropout",
         "lr0",
         "lrf",
@@ -436,6 +438,7 @@ MIXTURE_BOOL_KEYS = frozenset(
 )
 CFG_BOOL_KEYS = frozenset(
     {  # boolean-only arguments
+        "use_iomin_suppress",
         "save",
         "exist_ok",
         "verbose",

@@ -1,0 +1,1 @@
+/root/miniconda3/bin/python scripts/evaluate_linshe_visual_filter.py --run-id linshe_sa_vpe_20261124_2310 --batch 16 --workers 4 --embedding-batch-size 16
