@@ -1,0 +1,164 @@
+{
+  "evaluation": "YOLO box mAP@0.5:0.95 with center recovery before metric accumulation",
+  "test_root": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202",
+  "imgsz": 960,
+  "batch": 2,
+  "quantize": 16,
+  "conf_for_ap_sweep": 0.001,
+  "nms_iou": 0.7,
+  "center_recovery": {
+    "peak_threshold": 0.35,
+    "candidate_threshold": 0.001,
+    "candidate_max_conf": 0.25,
+    "min_peak_distance": 1,
+    "max_peaks": 100
+  },
+  "runs": [
+    {
+      "run": "ocdet_p3_split123_train2026",
+      "split": 123,
+      "seed": 2026,
+      "images": 558,
+      "map50_95": 0.7142440503894084,
+      "map50": 0.9771172389090799,
+      "map75": 0.8373187219303917,
+      "precision": 0.979091624736171,
+      "recall": 0.9562982005141388,
+      "recovery_stats": {
+        "peaks": 54324,
+        "unmatched_peaks": 51382,
+        "recovered_boxes": 216
+      }
+    },
+    {
+      "run": "ocdet_p3_split123_train2027",
+      "split": 123,
+      "seed": 2027,
+      "images": 558,
+      "map50_95": 0.7106984333420351,
+      "map50": 0.972905676157766,
+      "map75": 0.8377951809786613,
+      "precision": 0.9703351198645512,
+      "recall": 0.9670024078764439,
+      "recovery_stats": {
+        "peaks": 45468,
+        "unmatched_peaks": 42325,
+        "recovered_boxes": 267
+      }
+    },
+    {
+      "run": "ocdet_p3_split123_train88",
+      "split": 123,
+      "seed": 88,
+      "images": 558,
+      "map50_95": 0.7110522901027656,
+      "map50": 0.9761783190588857,
+      "map75": 0.8432075606236884,
+      "precision": 0.9592594636279503,
+      "recall": 0.9684560432632412,
+      "recovery_stats": {
+        "peaks": 29207,
+        "unmatched_peaks": 24090,
+        "recovered_boxes": 1078
+      }
+    },
+    {
+      "run": "ocdet_p3_split42_train2026",
+      "split": 42,
+      "seed": 2026,
+      "images": 556,
+      "map50_95": 0.7317856273340531,
+      "map50": 0.9920520982057339,
+      "map75": 0.8353965054577779,
+      "precision": 0.9849916229478083,
+      "recall": 0.9649561952440551,
+      "recovery_stats": {
+        "peaks": 55600,
+        "unmatched_peaks": 52188,
+        "recovered_boxes": 185
+      }
+    },
+    {
+      "run": "ocdet_p3_split42_train2027",
+      "split": 42,
+      "seed": 2027,
+      "images": 556,
+      "map50_95": 0.7250098086480514,
+      "map50": 0.9909672863310629,
+      "map75": 0.848351448817298,
+      "precision": 0.9772853051541577,
+      "recall": 0.9692601594979567,
+      "recovery_stats": {
+        "peaks": 11230,
+        "unmatched_peaks": 9832,
+        "recovered_boxes": 31
+      }
+    },
+    {
+      "run": "ocdet_p3_split42_train88",
+      "split": 42,
+      "seed": 88,
+      "images": 556,
+      "map50_95": 0.7303270772982801,
+      "map50": 0.9901248849455604,
+      "map75": 0.844133985637902,
+      "precision": 0.9859457121210232,
+      "recall": 0.9658067136164759,
+      "recovery_stats": {
+        "peaks": 28172,
+        "unmatched_peaks": 27359,
+        "recovered_boxes": 143
+      }
+    },
+    {
+      "run": "ocdet_p3_split88_train2026",
+      "split": 88,
+      "seed": 2026,
+      "images": 554,
+      "map50_95": 0.7169146178870449,
+      "map50": 0.9851295719616612,
+      "map75": 0.8241874452988003,
+      "precision": 0.9645863440152863,
+      "recall": 0.9724310776942355,
+      "recovery_stats": {
+        "peaks": 55400,
+        "unmatched_peaks": 54873,
+        "recovered_boxes": 65
+      }
+    },
+    {
+      "run": "ocdet_p3_split88_train2027",
+      "split": 88,
+      "seed": 2027,
+      "images": 554,
+      "map50_95": 0.7202746216959629,
+      "map50": 0.9839733431676384,
+      "map75": 0.8314836367730052,
+      "precision": 0.9742325334950703,
+      "recall": 0.9661654135338346,
+      "recovery_stats": {
+        "peaks": 55400,
+        "unmatched_peaks": 51112,
+        "recovered_boxes": 468
+      }
+    },
+    {
+      "run": "ocdet_p3_split88_train88",
+      "split": 88,
+      "seed": 88,
+      "images": 554,
+      "map50_95": 0.7179640320531381,
+      "map50": 0.9881993774350544,
+      "map75": 0.8481160536737298,
+      "precision": 0.9737918227748782,
+      "recall": 0.974937343358396,
+      "recovery_stats": {
+        "peaks": 22062,
+        "unmatched_peaks": 20588,
+        "recovered_boxes": 95
+      }
+    }
+  ],
+  "mean_map50_95": 0.7198078398611932,
+  "population_std_map50_95": 0.0073315692284060254
+}

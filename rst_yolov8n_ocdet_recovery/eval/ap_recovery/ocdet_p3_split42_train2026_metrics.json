@@ -1,0 +1,16 @@
+{
+  "run": "ocdet_p3_split42_train2026",
+  "split": 42,
+  "seed": 2026,
+  "images": 556,
+  "map50_95": 0.7317856273340531,
+  "map50": 0.9920520982057339,
+  "map75": 0.8353965054577779,
+  "precision": 0.9849916229478083,
+  "recall": 0.9649561952440551,
+  "recovery_stats": {
+    "peaks": 55600,
+    "unmatched_peaks": 52188,
+    "recovered_boxes": 185
+  }
+}

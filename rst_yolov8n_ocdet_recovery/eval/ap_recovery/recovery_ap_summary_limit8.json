@@ -1,0 +1,36 @@
+{
+  "evaluation": "YOLO box mAP@0.5:0.95 with center recovery before metric accumulation",
+  "test_root": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202",
+  "imgsz": 960,
+  "batch": 2,
+  "quantize": 16,
+  "conf_for_ap_sweep": 0.001,
+  "nms_iou": 0.7,
+  "center_recovery": {
+    "peak_threshold": 0.35,
+    "candidate_threshold": 0.0001,
+    "candidate_max_conf": 0.25,
+    "min_peak_distance": 1,
+    "max_peaks": 100
+  },
+  "runs": [
+    {
+      "run": "ocdet_p3_split42_train2026",
+      "split": 42,
+      "seed": 2026,
+      "images": 8,
+      "map50_95": 0.8591777777777778,
+      "map50": 0.995,
+      "map75": 0.995,
+      "precision": 0.9956884511512208,
+      "recall": 1.0,
+      "recovery_stats": {
+        "peaks": 800,
+        "unmatched_peaks": 744,
+        "recovered_boxes": 6
+      }
+    }
+  ],
+  "mean_map50_95": 0.8591777777777778,
+  "population_std_map50_95": 0.0
+}

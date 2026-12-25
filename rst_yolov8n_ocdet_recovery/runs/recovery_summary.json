@@ -1,0 +1,272 @@
+[
+  {
+    "run": "ocdet_p3_split123_train2026",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split123_train2026\\weights\\best.pt",
+    "split": "123",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_123\\test_images.txt",
+    "image_count": 558,
+    "result_count": 558,
+    "detection_count": 948,
+    "recovery": {
+      "center_peaks": 53835,
+      "unmatched_peaks": 50838,
+      "recovered_boxes": 283,
+      "images_with_recovery_stats": 558,
+      "center_forward_batches": 279,
+      "center_logits_batches": 279
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split123_train2026_recovery"
+  },
+  {
+    "run": "ocdet_p3_split123_train2027",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split123_train2027\\weights\\best.pt",
+    "split": "123",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_123\\test_images.txt",
+    "image_count": 558,
+    "result_count": 558,
+    "detection_count": 966,
+    "recovery": {
+      "center_peaks": 41849,
+      "unmatched_peaks": 38882,
+      "recovered_boxes": 283,
+      "images_with_recovery_stats": 558,
+      "center_forward_batches": 279,
+      "center_logits_batches": 279
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split123_train2027_recovery"
+  },
+  {
+    "run": "ocdet_p3_split123_train88",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split123_train88\\weights\\best.pt",
+    "split": "123",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_123\\test_images.txt",
+    "image_count": 558,
+    "result_count": 558,
+    "detection_count": 1011,
+    "recovery": {
+      "center_peaks": 40517,
+      "unmatched_peaks": 37443,
+      "recovered_boxes": 370,
+      "images_with_recovery_stats": 558,
+      "center_forward_batches": 279,
+      "center_logits_batches": 279
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split123_train88_recovery"
+  },
+  {
+    "run": "ocdet_p3_split42_train2026",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split42_train2026\\weights\\best.pt",
+    "split": "42",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_42\\test_images.txt",
+    "image_count": 556,
+    "result_count": 556,
+    "detection_count": 888,
+    "recovery": {
+      "center_peaks": 55600,
+      "unmatched_peaks": 52455,
+      "recovered_boxes": 114,
+      "images_with_recovery_stats": 556,
+      "center_forward_batches": 278,
+      "center_logits_batches": 278
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split42_train2026_recovery"
+  },
+  {
+    "run": "ocdet_p3_split42_train2027",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split42_train2027\\weights\\best.pt",
+    "split": "42",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_42\\test_images.txt",
+    "image_count": 556,
+    "result_count": 556,
+    "detection_count": 841,
+    "recovery": {
+      "center_peaks": 3627,
+      "unmatched_peaks": 2265,
+      "recovered_boxes": 11,
+      "images_with_recovery_stats": 556,
+      "center_forward_batches": 278,
+      "center_logits_batches": 278
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split42_train2027_recovery"
+  },
+  {
+    "run": "ocdet_p3_split42_train88",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split42_train88\\weights\\best.pt",
+    "split": "42",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_42\\test_images.txt",
+    "image_count": 556,
+    "result_count": 556,
+    "detection_count": 971,
+    "recovery": {
+      "center_peaks": 32560,
+      "unmatched_peaks": 31798,
+      "recovered_boxes": 280,
+      "images_with_recovery_stats": 556,
+      "center_forward_batches": 278,
+      "center_logits_batches": 278
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split42_train88_recovery"
+  },
+  {
+    "run": "ocdet_p3_split88_train2026",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split88_train2026\\weights\\best.pt",
+    "split": "88",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_88\\test_images.txt",
+    "image_count": 554,
+    "result_count": 554,
+    "detection_count": 879,
+    "recovery": {
+      "center_peaks": 55400,
+      "unmatched_peaks": 54706,
+      "recovered_boxes": 67,
+      "images_with_recovery_stats": 554,
+      "center_forward_batches": 277,
+      "center_logits_batches": 277
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split88_train2026_recovery"
+  },
+  {
+    "run": "ocdet_p3_split88_train2027",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split88_train2027\\weights\\best.pt",
+    "split": "88",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_88\\test_images.txt",
+    "image_count": 554,
+    "result_count": 554,
+    "detection_count": 1033,
+    "recovery": {
+      "center_peaks": 54947,
+      "unmatched_peaks": 50351,
+      "recovered_boxes": 404,
+      "images_with_recovery_stats": 554,
+      "center_forward_batches": 277,
+      "center_logits_batches": 277
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split88_train2027_recovery"
+  },
+  {
+    "run": "ocdet_p3_split88_train88",
+    "weights": "D:\\program\\yolo-master\\rst_yolov8n_ocdet\\runs\\ocdet_p3_split88_train88\\weights\\best.pt",
+    "split": "88",
+    "test_manifest": "D:\\program\\yolo-master\\deer_experiments\\linshe_dataset\\splits_v4\\splits_txt\\splits_txt_dedup_20261202\\seed_88\\test_images.txt",
+    "image_count": 554,
+    "result_count": 554,
+    "detection_count": 844,
+    "recovery": {
+      "center_peaks": 22649,
+      "unmatched_peaks": 21209,
+      "recovered_boxes": 53,
+      "images_with_recovery_stats": 554,
+      "center_forward_batches": 277,
+      "center_logits_batches": 277
+    },
+    "settings": {
+      "imgsz": 960,
+      "batch": 2,
+      "quantize": 16,
+      "conf": 0.25,
+      "iou": 0.7,
+      "peak_threshold": 0.35,
+      "candidate_conf": 0.01,
+      "min_distance": 1,
+      "association_px": 8.0,
+      "max_peaks": 100
+    },
+    "output_dir": "D:\\program\\yolo-master\\rst_yolov8n_ocdet_recovery\\runs\\ocdet_p3_split88_train88_recovery"
+  }
+]

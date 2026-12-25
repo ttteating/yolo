@@ -1,0 +1,16 @@
+{
+  "run": "ocdet_p3_split88_train2027",
+  "split": 88,
+  "seed": 2027,
+  "images": 554,
+  "map50_95": 0.7202746216959629,
+  "map50": 0.9839733431676384,
+  "map75": 0.8314836367730052,
+  "precision": 0.9742325334950703,
+  "recall": 0.9661654135338346,
+  "recovery_stats": {
+    "peaks": 55400,
+    "unmatched_peaks": 51112,
+    "recovered_boxes": 468
+  }
+}
