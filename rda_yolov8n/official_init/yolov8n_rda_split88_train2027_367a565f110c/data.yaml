@@ -1,0 +1,6 @@
+path: /root/autodl-tmp/data
+names:
+  0: Moschus berezovskii
+train: /root/autodl-tmp/yolo-master/rda_yolov8n/runs/official_init/yolov8n_rda_split88_train2027_367a565f110c/train.txt
+val: /root/autodl-tmp/yolo-master/rda_yolov8n/runs/official_init/yolov8n_rda_split88_train2027_367a565f110c/val.txt
+test: /root/autodl-tmp/yolo-master/rda_yolov8n/runs/official_init/yolov8n_rda_split88_train2027_367a565f110c/test.txt

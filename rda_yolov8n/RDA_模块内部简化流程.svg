@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="340" viewBox="0 0 1800 340" role="img" aria-labelledby="title desc">
+  <title id="title">RDA 模块内部简化流程</title>
+  <desc id="desc">输入特征经过归一化、可变形注意力、残差连接、前馈网络和残差连接，输出增强特征。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#34445c"/>
+    </marker>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: #f4f8fd; stroke: #9eafc5; stroke-width: 2.5; }
+      .focus { fill: #dceaff; stroke: #2864e8; stroke-width: 3; }
+      .text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 25px; fill: #263b59; text-anchor: middle; dominant-baseline: middle; }
+      .arrow { fill: none; stroke: #34445c; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="1800" height="340"/>
+
+  <rect class="box" x="35" y="120" width="185" height="100" rx="18"/>
+  <text class="text" x="127" y="170">输入特征</text>
+
+  <rect class="focus" x="275" y="120" width="190" height="100" rx="18"/>
+  <text class="text" x="370" y="170">LayerNorm</text>
+
+  <rect class="focus" x="520" y="120" width="250" height="100" rx="18"/>
+  <text class="text" x="645" y="170">可变形注意力</text>
+
+  <rect class="box" x="825" y="120" width="190" height="100" rx="18"/>
+  <text class="text" x="920" y="170">残差连接</text>
+
+  <rect class="focus" x="1070" y="120" width="220" height="100" rx="18"/>
+  <text class="text" x="1180" y="170">LayerNorm + FFN</text>
+
+  <rect class="box" x="1345" y="120" width="190" height="100" rx="18"/>
+  <text class="text" x="1440" y="170">残差连接</text>
+
+  <rect class="box" x="1590" y="120" width="175" height="100" rx="18"/>
+  <text class="text" x="1677" y="170">输出特征</text>
+
+  <path class="arrow" d="M220 170 H275"/>
+  <path class="arrow" d="M465 170 H520"/>
+  <path class="arrow" d="M770 170 H825"/>
+  <path class="arrow" d="M1015 170 H1070"/>
+  <path class="arrow" d="M1290 170 H1345"/>
+  <path class="arrow" d="M1535 170 H1590"/>
+</svg>

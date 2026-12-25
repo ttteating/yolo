@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1180" viewBox="0 0 2200 1180" role="img" aria-labelledby="title desc">
+  <title id="title">YOLOv8n 加入 RDA 算法流程图</title>
+  <desc id="desc">YOLOv8n 的 P3 和 P4 检测特征进入 RDA，P5 直接进入三尺度检测头。下方展开单个 RDA 的可变形采样、残差和 FFN 流程。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#34445c"/>
+    </marker>
+    <marker id="blueArrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#2864e8"/>
+    </marker>
+    <style>
+      .title { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 38px; font-weight: 700; fill: #172b4d; }
+      .subtitle { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 19px; fill: #62738d; }
+      .node { fill: #f4f8fd; stroke: #9eafc5; stroke-width: 2.5; }
+      .focus { fill: #dceaff; stroke: #2864e8; stroke-width: 3; }
+      .pill { fill: #fff; stroke: #2864e8; stroke-width: 2.5; }
+      .label { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 23px; fill: #263b59; text-anchor: middle; }
+      .small { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 17px; fill: #60718a; text-anchor: middle; }
+      .blue { fill: #2864e8; }
+      .line { fill: none; stroke: #34445c; stroke-width: 3; marker-end: url(#arrow); }
+      .branch { fill: none; stroke: #34445c; stroke-width: 3; }
+      .blueLine { fill: none; stroke: #2864e8; stroke-width: 3; marker-end: url(#blueArrow); }
+      .dash { fill: none; stroke: #2864e8; stroke-width: 2.5; stroke-dasharray: 9 8; marker-end: url(#blueArrow); }
+      .section { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 22px; font-weight: 700; fill: #2864e8; }
+    </style>
+  </defs>
+
+  <rect width="2200" height="1180" fill="#ffffff"/>
+  <text class="title" x="72" y="72">YOLOv8n + RDA 检测流程</text>
+  <text class="subtitle" x="74" y="108">在 P3、P4 的 Detect 输入支路增加单尺度可变形注意力，P5 保持原连接</text>
+
+  <rect x="48" y="142" width="2104" height="352" rx="24" fill="#fbfcfe" stroke="#e3eaf3" stroke-width="2"/>
+  <text class="section" x="82" y="180">YOLOv8n 多尺度检测路径</text>
+
+  <rect class="node" x="82" y="252" width="190" height="104" rx="20"/>
+  <text class="label" x="177" y="296">输入图像</text>
+  <text class="small" x="177" y="328">B × 3 × H × W</text>
+
+  <rect class="node" x="344" y="220" width="400" height="170" rx="22"/>
+  <text class="label" x="544" y="280">YOLOv8n</text>
+  <text class="label" x="544" y="316">骨干特征提取与 PAN 融合</text>
+  <text class="small" x="544" y="354">生成 P3 / P4 / P5 特征</text>
+  <path class="line" d="M272 304 H344"/>
+
+  <path class="branch" d="M744 266 H786 V234 H824 M786 266 V334 H824 M786 334 V434 H824"/>
+  <path class="blueLine" d="M804 234 H824"/>
+  <path class="blueLine" d="M804 334 H824"/>
+  <path class="blueLine" d="M804 434 H824"/>
+
+  <rect class="pill" x="824" y="207" width="105" height="54" rx="27"/>
+  <text class="label blue" x="876" y="243">P3</text>
+  <text class="small" x="976" y="229">64 通道 · stride 8</text>
+  <path class="line" d="M929 234 H1022"/>
+  <rect class="focus" x="1022" y="198" width="250" height="72" rx="18"/>
+  <text class="label" x="1147" y="229">新增 RDA</text>
+  <text class="small" x="1147" y="253">8 头 · 每头 4 点</text>
+
+  <rect class="pill" x="824" y="307" width="105" height="54" rx="27"/>
+  <text class="label blue" x="876" y="343">P4</text>
+  <text class="small" x="976" y="329">128 通道 · stride 16</text>
+  <path class="line" d="M929 334 H1022"/>
+  <rect class="focus" x="1022" y="298" width="250" height="72" rx="18"/>
+  <text class="label" x="1147" y="329">新增 RDA</text>
+  <text class="small" x="1147" y="353">8 头 · 每头 4 点</text>
+
+  <rect class="pill" x="824" y="407" width="105" height="54" rx="27"/>
+  <text class="label blue" x="876" y="443">P5</text>
+  <text class="small" x="976" y="429">256 通道 · stride 32</text>
+
+  <rect class="node" x="1435" y="276" width="300" height="150" rx="22"/>
+  <text class="label" x="1585" y="326">三尺度 Detect</text>
+  <text class="small" x="1585" y="362">输入顺序 [P3, P4, P5]</text>
+  <text class="small" x="1585" y="390">分类 + 边框回归 + DFL</text>
+  <rect class="node" x="1850" y="294" width="250" height="114" rx="22"/>
+  <text class="label" x="1975" y="340">目标检测结果</text>
+  <text class="small" x="1975" y="373">类别、置信度、边界框</text>
+
+  <path class="branch" d="M1272 234 H1350 V310 H1404"/>
+  <path class="line" d="M1404 310 H1435"/>
+  <path class="line" d="M1272 334 H1435"/>
+  <path class="branch" d="M929 434 H1350 V390 H1404"/>
+  <path class="line" d="M1404 390 H1435"/>
+  <path class="line" d="M1735 351 H1850"/>
+
+  <rect x="48" y="524" width="2104" height="428" rx="24" fill="#fbfcfe" stroke="#e3eaf3" stroke-width="2"/>
+  <text class="section" x="82" y="563">单个 RDA 模块内部</text>
+  <text class="subtitle" x="82" y="593">B × C × H × W 输入输出形状不变，当前 P3 / P4 各使用一个独立模块</text>
+
+  <rect class="node" x="82" y="665" width="190" height="110" rx="18"/>
+  <text class="label" x="177" y="711">输入特征 X</text>
+  <text class="small" x="177" y="745">B × C × H × W</text>
+  <path class="line" d="M272 720 H332"/>
+
+  <rect class="focus" x="332" y="665" width="230" height="110" rx="18"/>
+  <text class="label" x="447" y="711">LayerNorm</text>
+  <text class="small" x="447" y="745">展平为 B × HW × C</text>
+  <path class="line" d="M562 720 H622"/>
+
+  <rect class="focus" x="622" y="645" width="400" height="150" rx="20"/>
+  <text class="label" x="822" y="687">单尺度 MSDeformAttn</text>
+  <text class="small" x="822" y="722">查询预测采样偏移 Δp 与权重 A</text>
+  <text class="small" x="822" y="754">像素中心参考点 · 双线性采样 · 加权聚合</text>
+
+  <rect class="node" x="1092" y="650" width="250" height="140" rx="20"/>
+  <text class="label" x="1217" y="691">子层残差</text>
+  <text class="small" x="1217" y="726">Y = X + γₐ · DAM(LN(X))</text>
+  <text class="small" x="1217" y="760">γₐ 初始为 1e-3</text>
+  <path class="line" d="M1022 720 H1092"/>
+
+  <rect class="focus" x="1412" y="665" width="220" height="110" rx="18"/>
+  <text class="label" x="1522" y="711">LayerNorm + FFN</text>
+  <text class="small" x="1522" y="745">C → 4C → C · GELU</text>
+  <path class="line" d="M1342 720 H1412"/>
+
+  <rect class="node" x="1702" y="650" width="250" height="140" rx="20"/>
+  <text class="label" x="1827" y="691">子层残差</text>
+  <text class="small" x="1827" y="726">输出 = Y + γₘ · FFN(LN(Y))</text>
+  <text class="small" x="1827" y="760">γₘ 初始为 1e-3</text>
+  <path class="line" d="M1632 720 H1702"/>
+
+  <rect class="node" x="1990" y="665" width="130" height="110" rx="18"/>
+  <text class="label" x="2055" y="711">输出</text>
+  <text class="small" x="2055" y="745">BCHW</text>
+  <path class="line" d="M1952 720 H1990"/>
+
+  <rect x="332" y="823" width="1788" height="86" rx="16" fill="#f1f6ff" stroke="#c9d9f5" stroke-width="2"/>
+  <text class="small" x="1226" y="857">初始化来自官方 Deformable DETR 风格：偏移投影权重置零、按注意力头方向径向布点、注意力 logits 置零后均匀分配</text>
+  <text class="small" x="1226" y="884">残差缩放让新分支从较小幅度开始学习；RDA 仅接在 Detect 支路，PAN 融合仍使用原 C2f 特征</text>
+
+  <rect x="48" y="982" width="2104" height="146" rx="24" fill="#f6f9fd" stroke="#d7e1ed" stroke-width="2"/>
+  <text class="section" x="82" y="1021">训练初始化与连接要点</text>
+  <rect class="node" x="82" y="1043" width="360" height="60" rx="16"/>
+  <text class="label" x="262" y="1081">同组 YOLOv8n 官方预训练权重</text>
+  <path class="blueLine" d="M442 1073 H520"/>
+  <rect class="node" x="520" y="1043" width="420" height="60" rx="16"/>
+  <text class="label" x="730" y="1081">迁移兼容的骨干、颈部与 Detect 权重</text>
+  <path class="blueLine" d="M940 1073 H1018"/>
+  <rect class="focus" x="1018" y="1043" width="300" height="60" rx="16"/>
+  <text class="label" x="1168" y="1081">初始化新增 RDA 参数</text>
+  <path class="blueLine" d="M1318 1073 H1396"/>
+  <rect class="node" x="1396" y="1043" width="704" height="60" rx="16"/>
+  <text class="label" x="1748" y="1081">按 YOLOv8n 训练协议端到端微调</text>
+</svg>
