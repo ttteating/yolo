@@ -1,0 +1,6 @@
+path: C:/Users/Eattin/Downloads/data.rar/day_plus
+names:
+  0: Moschus berezovskii
+train: D:/program/yolo-master/rst_yolov8n_ocdet/runs/official_init/yolov8n_rst_ocdet_center_split42_train2026_s8_dry_606733c35cf3/train.txt
+val: D:/program/yolo-master/rst_yolov8n_ocdet/runs/official_init/yolov8n_rst_ocdet_center_split42_train2026_s8_dry_606733c35cf3/val.txt
+test: D:/program/yolo-master/rst_yolov8n_ocdet/runs/official_init/yolov8n_rst_ocdet_center_split42_train2026_s8_dry_606733c35cf3/test.txt
