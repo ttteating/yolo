@@ -1,0 +1,42 @@
+{
+  "manifest": "D:\\program\\RST\\rst_test_evaluation_20261204\\rebased\\seed_42\\test.txt",
+  "weights": "rst_yolov8n\\runs\\rst_yolov8n_split42_train2026\\weights\\best.pt",
+  "imgsz": 960,
+  "conf": 0.25,
+  "nms_iou": 0.7,
+  "matching_iou": 0.5,
+  "groups": {
+    "all": {
+      "frames": 556,
+      "instances": 799,
+      "covered_raw": 799,
+      "covered_conf_005": 793,
+      "covered_before_nms": 784,
+      "covered_after_nms": 782
+    },
+    "dense": {
+      "frames": 70,
+      "instances": 193,
+      "covered_raw": 193,
+      "covered_conf_005": 192,
+      "covered_before_nms": 187,
+      "covered_after_nms": 186
+    },
+    "adjacent": {
+      "frames": 28,
+      "instances": 57,
+      "covered_raw": 57,
+      "covered_conf_005": 57,
+      "covered_before_nms": 55,
+      "covered_after_nms": 54
+    },
+    "single": {
+      "frames": 328,
+      "instances": 328,
+      "covered_raw": 328,
+      "covered_conf_005": 324,
+      "covered_before_nms": 323,
+      "covered_after_nms": 323
+    }
+  }
+}
